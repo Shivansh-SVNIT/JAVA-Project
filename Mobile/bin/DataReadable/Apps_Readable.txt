@@ -1,0 +1,886 @@
+====================================================
+[ INSTALLED APPLICATIONS ]
+====================================================
+
+Package: com.vivo.assistantfunction
+Path:    /system/app/VivoAssistantFunctionSC/VivoAssistantFunctionSC.apk
+----------------------------------------------------
+Package: com.vivo.stepcount
+Path:    /system/app/StepCountService/StepCountService.apk
+----------------------------------------------------
+Package: com.android.systemui.plugin.globalactions.wallet
+Path:    /system/system_ext/priv-app/QuickAccessWallet/QuickAccessWallet.apk
+----------------------------------------------------
+Package: com.android.bbkmusic
+Path:    /system/app/BBKMusic/BBKMusic.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.nbu.paisa.user-WUCpetJ7psu7FtxfielCsw==/base.apk=com.google.android.apps.nbu.paisa.user
+Path:    /data/app/~~8h_urJwxoJqBTPPVpi_dWg
+----------------------------------------------------
+Package: com.android.bookmarkprovider
+Path:    /system/app/BookmarkProvider/BookmarkProvider.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.bard-fNKOLrRwMbQgSsfP6Ewuyw==/base.apk=com.google.android.apps.bard
+Path:    /data/app/~~o4DtKlPcCT3z41N6ytG4nA
+----------------------------------------------------
+Package: com.funtouch.uiengine
+Path:    /system/app/FuntouchUIEngine/FuntouchUIEngine.apk
+----------------------------------------------------
+Package: com.android.wifi.resources.overlay
+Path:    /vendor/overlay/WifiResOverlay/WifiResOverlay.apk
+----------------------------------------------------
+Package: com.android.keychain
+Path:    /system/priv-app/KeyChain/KeyChain.apk
+----------------------------------------------------
+Package: com.google.android.overlay.modules.documentsui
+Path:    /product/overlay/GoogleDocumentsUIOverlay.apk
+----------------------------------------------------
+Package: com.android.bbklog
+Path:    /system/dyn/app/BBKLOG/BBKLOG.apk
+----------------------------------------------------
+Package: com.chipone.touch.sensorcheck
+Path:    /system/app/Chipone_SensorTset_110/Chipone_SensorTset_110.apk
+----------------------------------------------------
+Package: com.mediatek.mdmconfig
+Path:    /system/app/MDMConfig/MDMConfig.apk
+----------------------------------------------------
+Package: com.google.android.gm
+Path:    /product/app/Gmail2/Gmail2.apk
+----------------------------------------------------
+Package: com.mediatek.ims
+Path:    /system/priv-app/ImsService/ImsService.apk
+----------------------------------------------------
+Package: com.google.android.overlay.modules.permissioncontroller
+Path:    /product/overlay/GooglePermissionControllerOverlay.apk
+----------------------------------------------------
+Package: =/com.google.android.partnersetup-dHx-doA291xuWcxpE0M5tQ==/base.apk=com.google.android.partnersetup
+Path:    /data/app/~~2K5OlBWc8VItnupiyuIg3A
+----------------------------------------------------
+Package: =/com.vivo.browser-utseqORxLyU7tah2EabttA==/base.apk=com.vivo.browser
+Path:    /data/app/~~1wlkYEaCTtaPf_qwX0hlqA
+----------------------------------------------------
+Package: com.android.wifi.system.mainline.resources.overlay
+Path:    /product/overlay/WifiSystemResMainlineOverlay/WifiSystemResMainlineOverlay.apk
+----------------------------------------------------
+Package: com.google.android.permissioncontroller
+Path:    /apex/com.android.permission/priv-app/GooglePermissionController@361154140/GooglePermissionController.apk
+----------------------------------------------------
+Package: com.bbk.theme
+Path:    /system/app/BBKTheme/BBKTheme.apk
+----------------------------------------------------
+Package: com.google.android.networkstack.overlay
+Path:    /vendor/app/GoogleNetworkStackResOverlay/GoogleNetworkStackResOverlay.apk
+----------------------------------------------------
+Package: =/com.google.android.webview-2QZjvC7nP9cczUBkduy3RA==/base.apk=com.google.android.webview
+Path:    /data/app/~~LcOYBE4ZBQm6CsFClFgMCw
+----------------------------------------------------
+Package: com.android.networkstack.tethering.overlay
+Path:    /vendor/app/TetheringResOverlay/TetheringResOverlay.apk
+----------------------------------------------------
+Package: com.jadard.noise
+Path:    /system/app/Jadard_Noise/Jadard_Noise.apk
+----------------------------------------------------
+Package: com.google.android.packageinstaller
+Path:    /system/priv-app/GooglePackageInstaller/GooglePackageInstaller.apk
+----------------------------------------------------
+Package: =/com.google.android.googlequicksearchbox-VmOJ7AbMncJiOOi_0PMJRg==/base.apk=com.google.android.googlequicksearchbox
+Path:    /data/app/~~R3ZvLlGTX2pgxUe7bGVuPA
+----------------------------------------------------
+Package: com.android.bips
+Path:    /system/priv-app/BuiltInPrintService/BuiltInPrintService.apk
+----------------------------------------------------
+Package: com.android.internal.systemui.navbar.threebutton
+Path:    /product/overlay/NavigationBarMode3Button/NavigationBarMode3ButtonOverlay.apk
+----------------------------------------------------
+Package: com.android.hotspot2.osulogin
+Path:    /apex/com.android.wifi/app/OsuLogin@TP1A.220624.014/OsuLogin.apk
+----------------------------------------------------
+Package: =/com.S2bytes.touch-H2pDDhz8Z_-YYFmOzgWisg==/base.apk=com.S2bytes.touch
+Path:    /data/app/~~1soP15JEkBo9JQbXRi-_eg
+----------------------------------------------------
+Package: =/com.truecaller-Y-CKZTzNLt-KpqNgCm4E_Q==/base.apk=com.truecaller
+Path:    /data/app/~~m4pepEPQAT4cYOY3xuO3-g
+----------------------------------------------------
+Package: com.google.android.safetycenter.resources
+Path:    /apex/com.android.permission/priv-app/GoogleSafetyCenterResources@361154140/GoogleSafetyCenterResources.apk
+----------------------------------------------------
+Package: com.google.android.ims
+Path:    /product/priv-app/CarrierServices/CarrierServices.apk
+----------------------------------------------------
+Package: com.vivo.faceui
+Path:    /system/app/FaceUI/FaceUI.apk
+----------------------------------------------------
+Package: com.vivo.daemonService
+Path:    /system/app/VivoDaemonService/VivoDaemonService.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.classroom-r_juUvTkQ8CJasVfwGFy0w==/base.apk=com.google.android.apps.classroom
+Path:    /data/app/~~9mnyFy0RJNWVC802YHv1Yw
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.comms
+Path:    /product/overlay/GmsConfigOverlayComms.apk
+----------------------------------------------------
+Package: com.yozo.vivo.office
+Path:    /system/dyn/priv-app/VivoOffice/VivoOffice.apk
+----------------------------------------------------
+Package: com.mediatek.mdmlsample
+Path:    /system/app/MDMLSample/MDMLSample.apk
+----------------------------------------------------
+Package: com.android.soundpicker
+Path:    /system/priv-app/SoundPicker/SoundPicker.apk
+----------------------------------------------------
+Package: com.android.internal.display.cutout.emulation.corner
+Path:    /product/overlay/DisplayCutoutEmulationCorner/DisplayCutoutEmulationCornerOverlay.apk
+----------------------------------------------------
+Package: com.mediatek.FrameworkResOverlayExt
+Path:    /vendor/overlay/FrameworkResOverlayExt/FrameworkResOverlayExt.apk
+----------------------------------------------------
+Package: =/com.bankofbaroda.mconnect-xnuC5GycgqtOVO3-NHL-Uw==/base.apk=com.bankofbaroda.mconnect
+Path:    /data/app/~~sqndTHhnsQQLN7t-_u6Puw
+----------------------------------------------------
+Package: =/andrapps.test2-Q4nA9Qg93Arj-LUy4utdbw==/base.apk=andrapps.test2
+Path:    /data/app/~~f0g3AQY3TGou_Y8tPyQxSg
+----------------------------------------------------
+Package: com.vivo.timerwidget
+Path:    /system/app/TimerWidget/TimerWidget.apk
+----------------------------------------------------
+Package: com.android.wifi.dialog
+Path:    /apex/com.android.wifi/app/WifiDialog@TP1A.220624.014/WifiDialog.apk
+----------------------------------------------------
+Package: android.overlay.vrro
+Path:    /vendor/overlay/VivoFrameworksResRRO.apk
+----------------------------------------------------
+Package: =/com.cashkaro-AEorkaAeGLZd_oJb--wU6Q==/base.apk=com.cashkaro
+Path:    /data/app/~~bX6xJwO-R5-SKttYsHutGA
+----------------------------------------------------
+Package: com.android.externalstorage
+Path:    /system/priv-app/ExternalStorageProvider/ExternalStorageProvider.apk
+----------------------------------------------------
+Package: com.android.incallui
+Path:    /system/app/InCallUI/InCallUI.apk
+----------------------------------------------------
+Package: =/com.google.android.documentsui-X-ew0oBE-dFwpSuQPPRMwg==/base.apk=com.google.android.documentsui
+Path:    /data/app/~~_aPyAwK0bEyanPmQkZlc2g
+----------------------------------------------------
+Package: com.android.cts.priv.ctsshim
+Path:    /apex/com.android.apex.cts.shim/priv-app/CtsShimPriv@1/CtsShimPriv.apk
+----------------------------------------------------
+Package: com.mediatek.gnss.nonframeworklbs
+Path:    /system/app/NonFrameworkLbs/NonFrameworkLbs.apk
+----------------------------------------------------
+Package: com.android.mms.service
+Path:    /system/priv-app/MmsService_T1/MmsService_T1.apk
+----------------------------------------------------
+Package: com.vivo.monochromeicons
+Path:    /system/app/MonochromeIcons/MonochromeIcons.apk
+----------------------------------------------------
+Package: =/com.google.android.networkstack--IPLZS1zzIBIAtxfNqzOUQ==/base.apk=com.google.android.networkstack
+Path:    /data/app/~~8M84FzQAIDytecZFolW7sw
+----------------------------------------------------
+Package: com.iqoo.user.engineermode
+Path:    /system/app/vivoUserEngineerMode/vivoUserEngineerMode.apk
+----------------------------------------------------
+Package: com.android.providers.telephony
+Path:    /system/priv-app/TelephonyProvider_T1/TelephonyProvider_T1.apk
+----------------------------------------------------
+Package: com.google.android.apps.photos
+Path:    /product/app/Photos/Photos.apk
+----------------------------------------------------
+Package: com.google.android.networkstack.tethering
+Path:    /apex/com.android.tethering/priv-app/TetheringGoogle@361153320/TetheringGoogle.apk
+----------------------------------------------------
+Package: com.chipone.touch.noise
+Path:    /system/app/CTS_Noise_BSP_110/CTS_Noise_BSP_110.apk
+----------------------------------------------------
+Package: com.vivo.apprecommend
+Path:    /system/dyn/priv-app/VivoAppRecommendEX/VivoAppRecommendEX.apk
+----------------------------------------------------
+Package: com.google.ar.core
+Path:    /system/app/ARCoreStub0/ARCoreStub0.apk
+----------------------------------------------------
+Package: com.android.wallpapercropper
+Path:    /system/system_ext/priv-app/WallpaperCropper/WallpaperCropper.apk
+----------------------------------------------------
+Package: com.google.android.networkstack.overlay.vivo
+Path:    /vendor/overlay/NetworkStackGoogleOverlay.apk
+----------------------------------------------------
+Package: com.vivo.feedback
+Path:    /system/app/Feedback/Feedback.apk
+----------------------------------------------------
+Package: com.google.android.gms.location.history
+Path:    /product/app/GoogleLocationHistory/GoogleLocationHistory.apk
+----------------------------------------------------
+Package: com.mediatek.gnssdebugreport
+Path:    /system/app/GnssDebugReport/GnssDebugReport.apk
+----------------------------------------------------
+Package: com.vivo.easyshare
+Path:    /system/priv-app/EasyShareGlobal/EasyShareGlobal.apk
+----------------------------------------------------
+Package: com.android.contacts
+Path:    /system/priv-app/Contacts/Contacts.apk
+----------------------------------------------------
+Package: =/com.desmos.calculator-8VPq4dOHa9oj8VWJc3gIwg==/base.apk=com.desmos.calculator
+Path:    /data/app/~~yc37iF1GQQJIJVLwuHeZ9w
+----------------------------------------------------
+Package: com.google.android.ext.services
+Path:    /apex/com.android.extservices/priv-app/GoogleExtServices@361153320/GoogleExtServices.apk
+----------------------------------------------------
+Package: com.android.chrome
+Path:    /product/app/Chrome/Chrome.apk
+----------------------------------------------------
+Package: =/com.openai.chatgpt-XvCUsN6l-atFoODSzuaWjA==/base.apk=com.openai.chatgpt
+Path:    /data/app/~~dbPiUgr_0u-CeCCGy2zB-Q
+----------------------------------------------------
+Package: com.mediatek.frameworkresoverlay
+Path:    /vendor/overlay/FrameworkResOverlay/FrameworkResOverlay.apk
+----------------------------------------------------
+Package: com.vivo.sps
+Path:    /system/app/SuperProcessSystem/SuperProcessSystem.apk
+----------------------------------------------------
+Package: com.google.android.apps.safetyhub
+Path:    /product/priv-app/PersonalSafety/PersonalSafety.apk
+----------------------------------------------------
+Package: com.android.camera
+Path:    /system/app/VivoCamera/VivoCamera.apk
+----------------------------------------------------
+Package: com.wapi.wapicertmanager
+Path:    /system/priv-app/WapiCertManager/WapiCertManager.apk
+----------------------------------------------------
+Package: com.google.android.cellbroadcastreceiver
+Path:    /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastApp@361153320/GoogleCellBroadcastApp.apk
+----------------------------------------------------
+Package: com.android.bluetooth
+Path:    /system/app/Bluetooth/Bluetooth.apk
+----------------------------------------------------
+Package: =/com.bbk.account-yFc_O_9aShVSDwq7wGil2w==/base.apk=com.bbk.account
+Path:    /data/app/~~Qqes0AYL2OtThgcyxfn4Dg
+----------------------------------------------------
+Package: com.android.dialer
+Path:    /system/priv-app/Dialer/Dialer.apk
+----------------------------------------------------
+Package: =/com.google.android.youtube-BHIVfk_7Sshq1eT43aQ8LA==/base.apk=com.google.android.youtube
+Path:    /data/app/~~S8rWk9lHM0IP6MfNn5kLcw
+----------------------------------------------------
+Package: =/com.kvassyu.coding2.c-sGkLmGgVjEiBk4pwftStnA==/base.apk=com.kvassyu.coding2.c
+Path:    /data/app/~~-5Y6uth27xsB5gotqdo5bg
+----------------------------------------------------
+Package: =/com.budy4study.ui-1kPviTPseCqve3KmQ0CGNw==/base.apk=com.budy4study.ui
+Path:    /data/app/~~K-NB3RB6O0L3b4JxlTXlAQ
+----------------------------------------------------
+Package: com.android.internal.systemui.navbar.gestural_wide_back
+Path:    /product/overlay/NavigationBarModeGesturalWideBack/NavigationBarModeGesturalOverlayWideBack.apk
+----------------------------------------------------
+Package: com.android.providers.blockednumber
+Path:    /system/priv-app/BlockedNumberProvider/BlockedNumberProvider.apk
+----------------------------------------------------
+Package: com.mediatek.SettingsProviderResOverlay
+Path:    /vendor/overlay/SettingsProviderResOverlay/SettingsProviderResOverlay.apk
+----------------------------------------------------
+Package: com.android.wallpaperbackup
+Path:    /system/app/WallpaperBackup/WallpaperBackup.apk
+----------------------------------------------------
+Package: com.vivo.weather.provider
+Path:    /system/app/BBKWeatherProvider/BBKWeatherProvider.apk
+----------------------------------------------------
+Package: com.android.calllogbackup
+Path:    /system/priv-app/CallLogBackup/CallLogBackup.apk
+----------------------------------------------------
+Package: com.google.android.inputmethod.latin
+Path:    /system/app/Gboard/Gboard.apk
+----------------------------------------------------
+Package: com.vivo.epm
+Path:    /system/app/EPM/EPM.apk
+----------------------------------------------------
+Package: =/com.anthropic.claude-VdMSOZI7M9uI3XenGaZpWw==/base.apk=com.anthropic.claude
+Path:    /data/app/~~dm2TjgNgrh1C7OD7lV4kyA
+----------------------------------------------------
+Package: com.vivo.soundrecorder
+Path:    /system/app/BBKSoundRecorder/BBKSoundRecorder.apk
+----------------------------------------------------
+Package: com.vivo.smartshot
+Path:    /system/app/SmartShot/SmartShot.apk
+----------------------------------------------------
+Package: com.vivo.carrierlocation
+Path:    /product/app/CarrierLocation/CarrierLocation.apk
+----------------------------------------------------
+Package: com.google.android.ondevicepersonalization.services
+Path:    /apex/com.android.ondevicepersonalization/priv-app/OnDevicePersonalizationGoogle@361011000/OnDevicePersonalizationGoogle.apk
+----------------------------------------------------
+Package: com.bbk.theme.resources
+Path:    /system/app/VivoThemeRes_T1/VivoThemeRes_T1.apk
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.searchselector
+Path:    /product/overlay/GmsConfigOverlaySearchSelector.apk
+----------------------------------------------------
+Package: com.chipone.touch.datashow
+Path:    /system/app/CTS_RawDiff_110/CTS_RawDiff_110.apk
+----------------------------------------------------
+Package: =/android.autoinstalls.config.vivo.devices-N2E8pCL6QI-piK5EPvGWXg==/base.apk=android.autoinstalls.config.vivo.devices
+Path:    /data/app/~~7-Wdpkn2xP5sgKN9m6e9ag
+----------------------------------------------------
+Package: com.android.phone
+Path:    /system/priv-app/TeleService/TeleService.apk
+----------------------------------------------------
+Package: com.google.android.apps.nbu.files
+Path:    /product/app/FilesGoogle/FilesGoogle.apk
+----------------------------------------------------
+Package: com.android.wifi.system.resources.overlay
+Path:    /product/overlay/WifiSystemResOverlay/WifiSystemResOverlay.apk
+----------------------------------------------------
+Package: com.mediatek.cellbroadcastuiresoverlay
+Path:    /vendor/overlay/CellbroadcastUIResOverlay/CellbroadcastUIResOverlay.apk
+----------------------------------------------------
+Package: =/com.cloudflare.onedotonedotonedotone-z8DFEbJfQShE6gTS3y3bCg==/base.apk=com.cloudflare.onedotonedotonedotone
+Path:    /data/app/~~1V0oDn6_YMqQPsfid2YaZA
+----------------------------------------------------
+Package: com.vivo.widget.cleanspeed
+Path:    /system/app/CleanSpeed/CleanSpeed.apk
+----------------------------------------------------
+Package: com.android.companiondevicemanager
+Path:    /system/app/CompanionDeviceManager/CompanionDeviceManager.apk
+----------------------------------------------------
+Package: com.vivo.website
+Path:    /system/dyn/app/VivoWebsite/VivoWebsite.apk
+----------------------------------------------------
+Package: com.google.android.tts
+Path:    /product/app/SpeechServicesByGoogle/SpeechServicesByGoogle.apk
+----------------------------------------------------
+Package: =/com.iitms.sdsvnit-p16ZFbXQ78vYirwlNlhThA==/base.apk=com.iitms.sdsvnit
+Path:    /data/app/~~55PDUHrIx82RuKZKkTZMgA
+----------------------------------------------------
+Package: com.google.android.apps.googleassistant
+Path:    /product/app/GoogleAssistant/GoogleAssistant.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.docs-KUZbjegd-K-BhEvdn3JRnw==/base.apk=com.google.android.apps.docs
+Path:    /data/app/~~9VMH9pwOA4XxdV__BeqeUQ
+----------------------------------------------------
+Package: com.vivo.aiengine
+Path:    /system/app/AIEngine/AIEngine.apk
+----------------------------------------------------
+Package: com.vivo.engineercamera
+Path:    /system/app/EngineerCamera/EngineerCamera.apk
+----------------------------------------------------
+Package: com.android.stk
+Path:    /system/app/Stk/Stk.apk
+----------------------------------------------------
+Package: com.android.mtp
+Path:    /system/priv-app/MtpService/MtpService.apk
+----------------------------------------------------
+Package: com.android.providers.calendar
+Path:    /system/priv-app/CalendarProvider/CalendarProvider.apk
+----------------------------------------------------
+Package: com.android.bluetoothmidiservice
+Path:    /system/app/BluetoothMidiService/BluetoothMidiService.apk
+----------------------------------------------------
+Package: com.google.android.gms.supervision
+Path:    /product/priv-app/FamilyLinkParentalControls/FamilyLinkParentalControls.apk
+----------------------------------------------------
+Package: com.vivo.networkimprove
+Path:    /system/app/NetworkImprove/NetworkImprove.apk
+----------------------------------------------------
+Package: com.google.android.projection.gearhead
+Path:    /product/priv-app/AndroidAutoStub/AndroidAutoStub.apk
+----------------------------------------------------
+Package: com.android.networkstack.tethering.inprocess.overlay
+Path:    /vendor/app/InProcessTetheringResOverlay/InProcessTetheringResOverlay.apk
+----------------------------------------------------
+Package: com.mediatek.location.lppe.main
+Path:    /system/priv-app/LPPeService/LPPeService.apk
+----------------------------------------------------
+Package: com.vivo.gamewatch
+Path:    /system/app/GameWatch/GameWatch.apk
+----------------------------------------------------
+Package: =/com.google.mainline.adservices-PBG_AKf6eUaM53geSr8dSg==/base.apk=com.google.mainline.adservices
+Path:    /data/app/~~ozTt0wvJfYq9G7tJfYt3Qw
+----------------------------------------------------
+Package: com.android.launcher3
+Path:    /system/app/BBKLauncher2/BBKLauncher2.apk
+----------------------------------------------------
+Package: com.android.networkstack.overlay
+Path:    /vendor/app/NetworkStackResOverlay/NetworkStackResOverlay.apk
+----------------------------------------------------
+Package: com.android.sharedstoragebackup
+Path:    /system/priv-app/SharedStorageBackup/SharedStorageBackup.apk
+----------------------------------------------------
+Package: com.android.internal.display.cutout.emulation.waterfall
+Path:    /product/overlay/DisplayCutoutEmulationWaterfall/DisplayCutoutEmulationWaterfallOverlay.apk
+----------------------------------------------------
+Package: com.vivo.pem
+Path:    /system/app/PowerEffectManager/PowerEffectManager.apk
+----------------------------------------------------
+Package: com.vivo.abe
+Path:    /system/app/AppBehaviorEngine/AppBehaviorEngine.apk
+----------------------------------------------------
+Package: com.android.localtransport
+Path:    /system/priv-app/LocalTransport/LocalTransport.apk
+----------------------------------------------------
+Package: com.vivo.audiofx
+Path:    /system/app/AudioEffect/AudioEffect.apk
+----------------------------------------------------
+Package: com.android.inputdevices
+Path:    /system/priv-app/InputDevices/InputDevices.apk
+----------------------------------------------------
+Package: com.android.browser
+Path:    /system/dyn/priv-app/BrowserActivity/BrowserActivity.apk
+----------------------------------------------------
+Package: com.vivo.weather
+Path:    /system/app/BBKWeather/BBKWeather.apk
+----------------------------------------------------
+Package: com.android.cts.ctsshim
+Path:    /apex/com.android.apex.cts.shim/app/CtsShim@1/CtsShim.apk
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.gsa
+Path:    /product/overlay/GmsConfigOverlayGSA.apk
+----------------------------------------------------
+Package: com.android.cameraextensions
+Path:    /system/app/CameraExtensionsProxy/CameraExtensionsProxy.apk
+----------------------------------------------------
+Package: com.android.providers.downloads
+Path:    /system/priv-app/DownloadProvider/DownloadProvider.apk
+----------------------------------------------------
+Package: =/com.google.android.gms-97SZ1OVIGHAeFd2IaZE21A==/base.apk=com.google.android.gms
+Path:    /data/app/~~ohEcfB455f-movg3BJpCDQ
+----------------------------------------------------
+Package: com.android.ons
+Path:    /system/priv-app/ONS/ONS.apk
+----------------------------------------------------
+Package: com.android.proxyhandler
+Path:    /system/priv-app/ProxyHandler/ProxyHandler.apk
+----------------------------------------------------
+Package: com.vivo.doubletimezoneclock
+Path:    /system/app/DoubleTimezoneClock/DoubleTimezoneClock.apk
+----------------------------------------------------
+Package: com.google.android.onetimeinitializer
+Path:    /product/priv-app/GoogleOneTimeInitializer/GoogleOneTimeInitializer.apk
+----------------------------------------------------
+Package: =/com.google.android.contactkeys-l9JQDQ6WhyWlWvxjdhmVyQ==/base.apk=com.google.android.contactkeys
+Path:    /data/app/~~e_VkLcRfiQ3DH1eXzavhBw
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.geotz
+Path:    /product/overlay/GmsConfigOverlayGeotz.apk
+----------------------------------------------------
+Package: com.android.egg
+Path:    /system/app/EasterEgg/EasterEgg.apk
+----------------------------------------------------
+Package: com.google.android.adservices.api
+Path:    /apex/com.android.adservices/priv-app/AdServicesApkGoogle@361011000/AdServicesApkGoogle.apk
+----------------------------------------------------
+Package: =/com.google.android.captiveportallogin-0bcsK25Zes1Nks7H07vaUA==/base.apk=com.google.android.captiveportallogin
+Path:    /data/app/~~4ehhiJ1kzI6hHyRrFhV1tQ
+----------------------------------------------------
+Package: com.google.android.overlay.modules.ext.services
+Path:    /product/overlay/GoogleExtServicesConfigOverlay.apk
+----------------------------------------------------
+Package: =/ru.zdevs.zarchiver-JT7CUReOiu2OTvpoUi-umA==/base.apk=ru.zdevs.zarchiver
+Path:    /data/app/~~IazBuTNsfY-vzb6Mfw1Bxw
+----------------------------------------------------
+Package: com.vivo.fuelsummary
+Path:    /system/app/FuelSummary/FuelSummary.apk
+----------------------------------------------------
+Package: com.mediatek.systemuiresoverlay
+Path:    /vendor/overlay/SystemUIResOverlay/SystemUIResOverlay.apk
+----------------------------------------------------
+Package: com.android.internal.display.cutout.emulation.hole
+Path:    /product/overlay/DisplayCutoutEmulationHole/DisplayCutoutEmulationHoleOverlay.apk
+----------------------------------------------------
+Package: =/com.glgjing.stark-n4C6VKRGbC1rrfCFg9tC8Q==/base.apk=com.glgjing.stark
+Path:    /data/app/~~PRS1BlJ-tQiNIv1co_QOPA
+----------------------------------------------------
+Package: com.android.internal.display.cutout.emulation.double
+Path:    /product/overlay/DisplayCutoutEmulationDouble/DisplayCutoutEmulationDoubleOverlay.apk
+----------------------------------------------------
+Package: com.android.pacprocessor
+Path:    /system/app/PacProcessor/PacProcessor.apk
+----------------------------------------------------
+Package: com.android.managedprovisioning
+Path:    /system/priv-app/ManagedProvisioning/ManagedProvisioning.apk
+----------------------------------------------------
+Package: com.vivo.ewarranty
+Path:    /system/app/EWarranty/EWarranty.apk
+----------------------------------------------------
+Package: com.android.shell
+Path:    /system/priv-app/Shell/Shell.apk
+----------------------------------------------------
+Package: com.vivo.doubleinstance
+Path:    /system/app/DoubleInstance/DoubleInstance.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.restore-x0al2ZByPuxzekYZmETa6w==/base.apk=com.google.android.apps.restore
+Path:    /data/app/~~RGdgQo-uJWh6xj9zAg_rSQ
+----------------------------------------------------
+Package: com.vivo.minscreen
+Path:    /system/app/MinScreen/MinScreen.apk
+----------------------------------------------------
+Package: =/free.programming.programming-JDKk91190LbBd-Y7Sa4gxA==/base.apk=free.programming.programming
+Path:    /data/app/~~BZjypF1ruqcHzKQDBi-8fg
+----------------------------------------------------
+Package: com.google.android.ext.shared
+Path:    /system/app/GoogleExtShared/GoogleExtShared.apk
+----------------------------------------------------
+Package: com.android.providers.partnerbookmarks
+Path:    /system/app/PartnerBookmarksProvider/PartnerBookmarksProvider.apk
+----------------------------------------------------
+Package: com.android.cellbroadcastservice.overlay
+Path:    /product/overlay/CellBroadcastServiceRROSample.apk
+----------------------------------------------------
+Package: com.android.theme.font.notoserifsource
+Path:    /product/overlay/FontNotoSerifSource/FontNotoSerifSourceOverlay.apk
+----------------------------------------------------
+Package: com.google.android.setupwizard
+Path:    /system/system_ext/priv-app/SetupWizard/SetupWizard.apk
+----------------------------------------------------
+Package: com.google.android.overlay.modules.permissioncontroller.forframework
+Path:    /product/overlay/GooglePermissionControllerFrameworkOverlay.apk
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.asi
+Path:    /product/overlay/GmsConfigOverlayASI.apk
+----------------------------------------------------
+Package: com.google.android.feedback
+Path:    /system/system_ext/priv-app/GoogleFeedback/GoogleFeedback.apk
+----------------------------------------------------
+Package: com.android.certinstaller
+Path:    /system/priv-app/CertInstaller/CertInstaller.apk
+----------------------------------------------------
+Package: com.android.providers.settings
+Path:    /system/priv-app/SettingsProvider/SettingsProvider.apk
+----------------------------------------------------
+Package: com.android.settings
+Path:    /system/priv-app/Settings/Settings.apk
+----------------------------------------------------
+Package: =/com.video.fun.app-UVh1wKX2NZFHNb9uiTzOwQ==/base.apk=com.video.fun.app
+Path:    /data/app/~~ZYCLFbv5WBmUvxrP9LMI5g
+----------------------------------------------------
+Package: com.android.simappdialog
+Path:    /system/app/SimAppDialog/SimAppDialog.apk
+----------------------------------------------------
+Package: com.vivo.videoeditor
+Path:    /system/app/VideoEditor/VideoEditor.apk
+----------------------------------------------------
+Package: com.bbk.updater
+Path:    /system/app/Updater/Updater.apk
+----------------------------------------------------
+Package: com.vivo.compass
+Path:    /system/app/Compass/Compass.apk
+----------------------------------------------------
+Package: com.vivo.imanager
+Path:    /system/dyn/app/IqooSecure/IqooSecure.apk
+----------------------------------------------------
+Package: com.android.dynsystem
+Path:    /system/priv-app/DynamicSystemInstallationService/DynamicSystemInstallationService.apk
+----------------------------------------------------
+Package: com.android.printspooler
+Path:    /system/app/APrintSpooler/APrintSpooler.apk
+----------------------------------------------------
+Package: =/com.JindoBlu.TwoPlayerGamesChallenge-cvR42q6PKm08NrD3jHEDUQ==/base.apk=com.JindoBlu.TwoPlayerGamesChallenge
+Path:    /data/app/~~Yh-XE14ECbJ-uuX17NZqoA
+----------------------------------------------------
+Package: =/com.google.mainline.telemetry-L3TBEsp9qzWexDR0PbrJYQ==/base.apk=com.google.mainline.telemetry
+Path:    /data/app/~~Pd9euA493nrn-FoeOIFTkw
+----------------------------------------------------
+Package: =/com.google.android.as-tp7kJ4FiyfMFat8D24T6zA==/base.apk=com.google.android.as
+Path:    /data/app/~~gI7hZwGoWPrfgL9LQ4WNmg
+----------------------------------------------------
+Package: com.google.android.calendar
+Path:    /product/app/CalendarGoogle/CalendarGoogle.apk
+----------------------------------------------------
+Package: com.google.android.apps.docs.editors.slides
+Path:    /data/preload/com.google.android.apps.docs.editors.slides/EditorsSlides.apk
+----------------------------------------------------
+Package: com.vivo.simplelauncher
+Path:    /system/app/BBKSimpleLauncher/BBKSimpleLauncher.apk
+----------------------------------------------------
+Package: com.ringclip
+Path:    /system/app/RingClip/RingClip.apk
+----------------------------------------------------
+Package: com.google.android.apps.wellbeing
+Path:    /product/priv-app/Wellbeing/Wellbeing.apk
+----------------------------------------------------
+Package: com.vivo.pushservice
+Path:    /system/dyn/app/vivoPushEngine/vivoPushEngine.apk
+----------------------------------------------------
+Package: com.google.android.overlay.modules.modulemetadata.forframework
+Path:    /product/overlay/ModuleMetadataGoogleOverlay.apk
+----------------------------------------------------
+Package: com.android.storagemanager
+Path:    /system/system_ext/priv-app/StorageManager/StorageManager.apk
+----------------------------------------------------
+Package: com.vivo.game
+Path:    /system/dyn/app/vivogame/vivogame.apk
+----------------------------------------------------
+Package: com.mediatek.capctrl.service
+Path:    /system/priv-app/MtkCapCtrl/MtkCapCtrl.apk
+----------------------------------------------------
+Package: =/com.google.android.as.oss-MFKr1G45Xgu9dYOV6BvzfQ==/base.apk=com.google.android.as.oss
+Path:    /data/app/~~zXuFvOR6yadkwT-s3iw4Ag
+----------------------------------------------------
+Package: com.android.internal.systemui.navbar.gestural_narrow_back
+Path:    /product/overlay/NavigationBarModeGesturalNarrowBack/NavigationBarModeGesturalOverlayNarrowBack.apk
+----------------------------------------------------
+Package: com.android.providers.contacts
+Path:    /system/priv-app/ContactsProvider/ContactsProvider.apk
+----------------------------------------------------
+Package: com.vivo.setupwizard
+Path:    /system/priv-app/VivoSetupWizard/VivoSetupWizard.apk
+----------------------------------------------------
+Package: com.android.providers.media
+Path:    /system/priv-app/MediaProviderLegacy/MediaProviderLegacy.apk
+----------------------------------------------------
+Package: com.vivo.numbermark
+Path:    /system/priv-app/NumberMark/NumberMark.apk
+----------------------------------------------------
+Package: com.mediatek
+Path:    /system/app/mediatek-res/mediatek-res.apk
+----------------------------------------------------
+Package: =/com.google.android.apps.docs.editors.sheets-fiXg7Fyjk-QhH1oTGaxh7g==/base.apk=com.google.android.apps.docs.editors.sheets
+Path:    /data/app/~~8HlNbhQiMsjyvn42hjxaOw
+----------------------------------------------------
+Package: com.iqoo.aftersale.engineermode
+Path:    /system/app/vaem/vaem.apk
+----------------------------------------------------
+Package: com.jadard.tp
+Path:    /system/app/Jadard_Tp/Jadard_Tp.apk
+----------------------------------------------------
+Package: com.android.wm.shell
+Path:    /system/app/wmshellapp/wmshellapp.apk
+----------------------------------------------------
+Package: =/com.facebook.appmanager-Kwl8680qQCSYBLKajjNZFg==/base.apk=com.facebook.appmanager
+Path:    /data/app/~~NNvUc4j6bVe9jJuGxXJYiQ
+----------------------------------------------------
+Package: com.vivo.networkstate
+Path:    /system/app/NetworkState/NetworkState.apk
+----------------------------------------------------
+Package: com.vivo.appfilter
+Path:    /system/app/AppFilter/AppFilter.apk
+----------------------------------------------------
+Package: com.google.android.configupdater
+Path:    /product/priv-app/ConfigUpdater/ConfigUpdater.apk
+----------------------------------------------------
+Package: com.mediatek.gbaservice
+Path:    /system/priv-app/MtkGbaService/MtkGbaService.apk
+----------------------------------------------------
+Package: com.android.internal.systemui.navbar.gestural_extra_wide_back
+Path:    /product/overlay/NavigationBarModeGesturalExtraWideBack/NavigationBarModeGesturalOverlayExtraWideBack.apk
+----------------------------------------------------
+Package: com.google.android.gsf
+Path:    /system/system_ext/priv-app/GoogleServicesFramework/GoogleServicesFramework.apk
+----------------------------------------------------
+Package: =/com.google.android.dialer-0h3ITU4QktNK3wQw-Uip-g==/base.apk=com.google.android.dialer
+Path:    /data/app/~~ZshD5OxjeFf-T1kNFHeXrA
+----------------------------------------------------
+Package: com.android.se
+Path:    /system/app/SecureElement/SecureElement.apk
+----------------------------------------------------
+Package: com.android.carrierdefaultapp
+Path:    /system/app/CarrierDefaultApp/CarrierDefaultApp.apk
+----------------------------------------------------
+Package: com.vivo.unionpay
+Path:    /system/app/VivoUnionPayEx/VivoUnionPayEx.apk
+----------------------------------------------------
+Package: com.android.systemui
+Path:    /system/priv-app/SystemUI/SystemUI.apk
+----------------------------------------------------
+Package: com.google.android.printservice.recommendation
+Path:    /system/app/GooglePrintRecommendationService/GooglePrintRecommendationService.apk
+----------------------------------------------------
+Package: com.google.android.apps.maps
+Path:    /product/app/Maps/Maps.apk
+----------------------------------------------------
+Package: com.android.networkstack.inprocess.overlay
+Path:    /vendor/app/NetworkStackInProcessResOverlay/NetworkStackInProcessResOverlay.apk
+----------------------------------------------------
+Package: com.google.android.apps.setupwizard.searchselector
+Path:    /product/priv-app/SearchSelector/SearchSelector.apk
+----------------------------------------------------
+Package: com.google.android.appsearch.apk
+Path:    /apex/com.android.appsearch/priv-app/com.google.android.appsearch.apk@361153980/com.google.android.appsearch.apk.apk
+----------------------------------------------------
+Package: =/com.linkedin.android-MXkLipNqKZCD65Dkipkdwg==/base.apk=com.linkedin.android
+Path:    /data/app/~~8fRCf-8zj9nc6Y-hJ2sBXQ
+----------------------------------------------------
+Package: com.android.backupconfirm
+Path:    /system/priv-app/BackupRestoreConfirmation/BackupRestoreConfirmation.apk
+----------------------------------------------------
+Package: com.android.carrierconfig
+Path:    /system/system_ext/priv-app/CarrierConfig/CarrierConfig.apk
+----------------------------------------------------
+Package: com.vivo.crontab
+Path:    /system/app/BBKCrontab/BBKCrontab.apk
+----------------------------------------------------
+Package: com.debug.loggerui
+Path:    /system/app/DebugLoggerUI/DebugLoggerUI.apk
+----------------------------------------------------
+Package: com.android.location.fused
+Path:    /system/priv-app/FusedLocation/FusedLocation.apk
+----------------------------------------------------
+Package: com.android.deskclock
+Path:    /system/app/DeskClock/DeskClock.apk
+----------------------------------------------------
+Package: =/in.gov.swayam.app-QsJdkB84rSXtIxYZ2xCoxA==/base.apk=in.gov.swayam.app
+Path:    /data/app/~~4DOz83UiGk7LwZl2A3wTCw
+----------------------------------------------------
+Package: =/com.facebook.system-yWm5vKPGEci35rvXH1G6Kg==/base.apk=com.facebook.system
+Path:    /data/app/~~uXf-Dsz00D0QyeO0jUREFA
+----------------------------------------------------
+Package: com.android.settings.intelligence
+Path:    /system/priv-app/SettingsIntelligence/SettingsIntelligence.apk
+----------------------------------------------------
+Package: =/com.playit.videoplayer-sZvOObCtmP3k6GNW2UYTEw==/base.apk=com.playit.videoplayer
+Path:    /data/app/~~iTOpkZzYsajRhifhaUNHPA
+----------------------------------------------------
+Package: com.bbk.cloud
+Path:    /system/dyn/app/BBKCloud/BBKCloud.apk
+----------------------------------------------------
+Package: com.mediatek.miravision.ui
+Path:    /system/app/MiraVision/MiraVision.apk
+----------------------------------------------------
+Package: com.mediatek.telephony
+Path:    /system/priv-app/MtkTelephonyAssist/MtkTelephonyAssist.apk
+----------------------------------------------------
+Package: com.android.htmlviewer
+Path:    /system/app/HTMLViewer/HTMLViewer.apk
+----------------------------------------------------
+Package: com.google.android.apps.docs.editors.docs
+Path:    /data/preload/com.google.android.apps.docs.editors.docs/EditorsDocs.apk
+----------------------------------------------------
+Package: com.google.android.federatedcompute
+Path:    /apex/com.android.ondevicepersonalization/app/FederatedComputeGoogle@361011000/FederatedComputeGoogle.apk
+----------------------------------------------------
+Package: com.vivo.upslide
+Path:    /system/priv-app/UpSlide/UpSlide.apk
+----------------------------------------------------
+Package: com.android.server.telecom
+Path:    /system/priv-app/Telecom/Telecom.apk
+----------------------------------------------------
+Package: com.bbk.iqoo.logsystem
+Path:    /system/app/LogSystem/LogSystem.apk
+----------------------------------------------------
+Package: =/com.android.vending-9JWdmwBOPO2cmJfhIXuNjA==/base.apk=com.android.vending
+Path:    /data/app/~~Ml4Z-GQ4BGlVzIbOQzrbnQ
+----------------------------------------------------
+Package: com.vivo.notes
+Path:    /system/app/BBKNotes/BBKNotes.apk
+----------------------------------------------------
+Package: com.vivo.FMRadio
+Path:    /system/app/BBKFMRadio/BBKFMRadio.apk
+----------------------------------------------------
+Package: com.vivo.omacp
+Path:    /system/priv-app/Omacp/Omacp.apk
+----------------------------------------------------
+Package: com.google.android.apps.messaging
+Path:    /product/priv-app/Messages/Messages.apk
+----------------------------------------------------
+Package: com.android.wifi.resources
+Path:    /apex/com.android.wifi/priv-app/ServiceWifiResources@TP1A.220624.014/ServiceWifiResources.apk
+----------------------------------------------------
+Package: com.android.internal.systemui.navbar.gestural
+Path:    /product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk
+----------------------------------------------------
+Package: com.mediatek.lbs.em2.ui
+Path:    /system/app/LocationEM2/LocationEM2.apk
+----------------------------------------------------
+Package: =/com.google.chromeremotedesktop-_nvtgxgc30EbtOLHjSsJ1A==/base.apk=com.google.chromeremotedesktop
+Path:    /data/app/~~mFdHYv3uekHhQvJ-5YW8ag
+----------------------------------------------------
+Package: com.android.providers.userdictionary
+Path:    /system/app/UserDictionaryProvider/UserDictionaryProvider.apk
+----------------------------------------------------
+Package: com.android.emergency
+Path:    /product/priv-app/EmergencyInfoFallback/EmergencyInfoFallback.apk
+----------------------------------------------------
+Package: com.vivo.calculator
+Path:    /system/app/Calculator/Calculator.apk
+----------------------------------------------------
+Package: com.google.android.contacts
+Path:    /product/app/GoogleContacts/GoogleContacts.apk
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.common
+Path:    /product/overlay/GmsConfigOverlayCommon.apk
+----------------------------------------------------
+Package: com.google.android.overlay.modules.captiveportallogin.forframework
+Path:    /product/overlay/CaptivePortalLoginFrameworkOverlay.apk
+----------------------------------------------------
+Package: com.android.email.partnerprovider
+Path:    /system/app/GmailProvider/GmailProvider.apk
+----------------------------------------------------
+Package: com.google.android.connectivity.resources
+Path:    /apex/com.android.tethering/priv-app/ServiceConnectivityResourcesGoogle@361153320/ServiceConnectivityResourcesGoogle.apk
+----------------------------------------------------
+Package: android.overlay.vivoresrro
+Path:    /vendor/overlay/VivoResRRO.apk
+----------------------------------------------------
+Package: com.android.internal.display.cutout.emulation.tall
+Path:    /product/overlay/DisplayCutoutEmulationTall/DisplayCutoutEmulationTallOverlay.apk
+----------------------------------------------------
+Package: com.ilitek.touchscreen.noisev2
+Path:    /system/app/IlitekDeltaDiff_100/IlitekDeltaDiff_100.apk
+----------------------------------------------------
+Package: com.google.android.photopicker
+Path:    /apex/com.android.mediaprovider/priv-app/PhotopickerGoogle@361153920/PhotopickerGoogle.apk
+----------------------------------------------------
+Package: com.android.VideoPlayer
+Path:    /system/dyn/app/VideoPlayer/VideoPlayer.apk
+----------------------------------------------------
+Package: com.vivo.SmartKey
+Path:    /system/app/SmartKey/SmartKey.apk
+----------------------------------------------------
+Package: com.google.android.networkstack.tethering.overlay
+Path:    /vendor/app/GoogleTetheringResOverlay/GoogleTetheringResOverlay.apk
+----------------------------------------------------
+Package: com.android.cellbroadcast.overlay
+Path:    /product/overlay/CellBroadcastReceiverRROSample.apk
+----------------------------------------------------
+Package: =/com.whatsapp-nzc9EilCDCeaq88062A4NA==/base.apk=com.whatsapp
+Path:    /data/app/~~K4RaxRhwgcE2lk3WA3B5BA
+----------------------------------------------------
+Package: android
+Path:    /system/framework/framework-res.apk
+----------------------------------------------------
+Package: com.google.android.marvin.talkback
+Path:    /product/app/talkback/talkback.apk
+----------------------------------------------------
+Package: com.android.bbk.lockscreen3
+Path:    /system/app/LockScreen/LockScreen.apk
+----------------------------------------------------
+Package: com.vivo.upnpserver
+Path:    /system/app/UpnpServer/UpnpServer.apk
+----------------------------------------------------
+Package: com.mediatek.atci.service
+Path:    /system/priv-app/AtciService/AtciService.apk
+----------------------------------------------------
+Package: com.google.android.overlay.gmsconfig.photos
+Path:    /product/overlay/GmsConfigOverlayPhotos.apk
+----------------------------------------------------
+Package: =/com.kapp.youtube.final-Akr8a9L2eoF9GSN111JPwQ==/base.apk=com.kapp.youtube.final
+Path:    /data/app/~~qY_4IkRlb2SATEuzNhRM7A
+----------------------------------------------------
+Package: com.vivo.cota
+Path:    /system/app/COTA/COTA.apk
+----------------------------------------------------
+Package: =/com.facebook.services-LPUhcpNaMuMRCXLt1hJ9Jg==/base.apk=com.facebook.services
+Path:    /data/app/~~-e8OO9w5l6q2fEqKTwfH-g
+----------------------------------------------------
+Package: com.android.vpndialogs
+Path:    /system/priv-app/VpnDialogs/VpnDialogs.apk
+----------------------------------------------------
+Package: com.google.android.sdksandbox
+Path:    /apex/com.android.adservices/app/SdkSandboxGoogle@361011000/SdkSandboxGoogle.apk
+----------------------------------------------------
+Package: com.google.android.providers.media.module
+Path:    /apex/com.android.mediaprovider/priv-app/MediaProviderGoogle@361153920/MediaProviderGoogle.apk
+----------------------------------------------------
+Package: com.vivo.gallery
+Path:    /system/app/VivoGallery/VivoGallery.apk
+----------------------------------------------------
+Package: =/com.google.android.modulemetadata-7qB9SRfRRdk3LGBvIWYYJg==/base.apk=com.google.android.modulemetadata
+Path:    /data/app/~~IVk5kXezTB6SOYtRZVTEaw
+----------------------------------------------------
+Package: com.ilitek.touchscreen.tptest3X
+Path:    /system/app/Ili9883c_SensorTest_92/Ili9883c_SensorTest_92.apk
+----------------------------------------------------
+Package: com.vivo.Tips
+Path:    /system/dyn/app/VivoTips/VivoTips.apk
+----------------------------------------------------
+Package: com.android.uwb.resources
+Path:    /apex/com.android.uwb/priv-app/ServiceUwbResources@TP1A.220624.014/ServiceUwbResources.apk
+----------------------------------------------------
+Package: com.google.android.cellbroadcastservice
+Path:    /apex/com.android.cellbroadcast/priv-app/GoogleCellBroadcastServiceModule@361153320/GoogleCellBroadcastServiceModule.apk
+----------------------------------------------------
